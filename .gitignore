@@ -1,0 +1,20 @@
+# Python
+flask-fruit-api/venv/
+flask-fruit-api/__pycache__/
+flask-fruit-api/*.pyc
+flask-fruit-api/fruits.db
+
+# C#
+SwaggerNegativeTester/bin/
+SwaggerNegativeTester/obj/
+*.user
+
+# Reports
+report.md
+*.md.bak
+
+# Claude Code
+.claude/
+
+# macOS
+.DS_Store
